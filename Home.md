@@ -9,6 +9,7 @@ This repository contains the documentation for the _ITS Amplicon Analysis_ of st
 
 ### Project details
  * [Project metadata (tsv)](https://github.com/quadram-institute-bioscience/bambi-its/blob/master/data/metadata.tsv)
+ * [USEARCH Protocol](USEARCH)
 
 ### Analysis
  * [Dependencies, software used, bibliography](Software-used)
