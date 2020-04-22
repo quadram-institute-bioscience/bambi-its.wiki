@@ -1,4 +1,9 @@
-Welcome to the bambi-its wiki!
+This repository contains the documentation for the _ITS Amplicon Analysis_ of stool samples from preterm infants (BAMBI Study).
+
+## References
+ * [Archived analysis, 1.0](https://zenodo.org/record/3754489) - Intermediate files produced analyzing the raw reads (_doi:10.5281/zenodo.3754489_)
+
+## Contents
 
  * [Dependencies, software used, bibliography](Software-used)
  * [Notes](notes)
