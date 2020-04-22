@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/quadram-institute-bioscience/bambi-its/master/docs/bambi-its.png" width="600" height="100">
+<img src="https://raw.githubusercontent.com/quadram-institute-bioscience/bambi-its/master/docs/bambi-its.png" width="636" height="175">
 
 This repository contains the documentation for the _ITS Amplicon Analysis_ of stool samples from preterm infants (BAMBI Study).
 
