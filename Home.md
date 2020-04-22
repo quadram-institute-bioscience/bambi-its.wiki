@@ -1,3 +1,4 @@
 Welcome to the bambi-its wiki!
 
-[notes](notes)
+ * [Software used](Dependencies, software used, bibliography)
+ * [Notes](notes)
