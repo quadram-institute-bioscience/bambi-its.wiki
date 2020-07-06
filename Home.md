@@ -7,7 +7,7 @@ This [repository](https://github.com/quadram-institute-bioscience/bambi-its/) co
 
 ### Project details
  * [Project metadata (tsv)](https://github.com/quadram-institute-bioscience/bambi-its/blob/master/data/metadata.tsv)
- * [USEARCH Protocol](USEARCH)
+ * [USEARCH/Qiime2 Protocol](USEARCH)
 
 ### Analysis
  * [Dependencies, software used, bibliography](Software-used)
